@@ -640,7 +640,7 @@ namespace AlarmGenerator
             , string strTEID
             , string strUser)
         {
-            //cowntgz1BPo:APA91bHQsYVpwRW-lsAg9kvsa7C9f9hcBCCQv7XKcTD4h50wWVp8MaoQyIt5NRyde3SGf1k9N0OsaBSkpcTcQOyqu98KLRO0xnSSmMkYIbN7zZkc4J67EWHad6hMdYnHEyMKlXOeEUo4
+            
             var result = "-1";
             var webAddr = "https://fcm.googleapis.com/fcm/send";
 
@@ -648,7 +648,7 @@ namespace AlarmGenerator
             {
                 var httpWebRequest = (HttpWebRequest)WebRequest.Create(webAddr);
                 httpWebRequest.ContentType = "application/json";
-                httpWebRequest.Headers.Add(HttpRequestHeader.Authorization, "key=AAAAiFkQFfU:APA91bHBu4XNp8udWzDIxj25i1Jv2iQ2iPEWEN1O_zuRa_ZvIkXGQfMU_n1oqU0oHgXyxngEVFiquTu0xQr9U9IqDHQsKb1AHYChZ8yf4MSFTXeD0Sjd3pmRUaBjG2GnbxoPR7mj1N3R");
+                httpWebRequest.Headers.Add(HttpRequestHeader.Authorization, "key=TEST");
                 httpWebRequest.Method = "POST";
                 using (var streamWriter = new System.IO.StreamWriter(httpWebRequest.GetRequestStream()))
                 {
